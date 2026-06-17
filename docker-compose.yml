@@ -1,0 +1,73 @@
+# Lookie full-stack deployment.
+#
+#   docker compose up --build
+#
+# Optional Redis event store:
+#   REDIS_URL=redis://redis:6379 docker compose --profile redis up --build
+#
+# NOTE: the `images` and `artifacts` volumes start empty. Populate them by
+# running the Phase 1 scraper and the Phase 2 embedding/index build (see
+# backend/scraper and backend/ai-service READMEs) before visual search returns
+# results.
+
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+    ports:
+      - "27017:27017"
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    profiles: ["redis"]
+    volumes:
+      - redis-data:/data
+    ports:
+      - "6379:6379"
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    environment:
+      NODE_ENV: production
+      PORT: 5001
+      MONGO_URI: mongodb://mongo:27017/lookieDB
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production}
+      JWT_EXPIRES_IN: ${JWT_EXPIRES_IN:-7d}
+      CORS_ORIGINS: ${CORS_ORIGINS:-}
+      IMAGES_DIR: /data/images
+      ARTIFACTS_DIR: /app/ai-service/artifacts
+      REDIS_URL: ${REDIS_URL:-}
+      ENABLE_ADVANCED_RERANK: ${ENABLE_ADVANCED_RERANK:-true}
+      ENABLE_LEARNING_RANK: ${ENABLE_LEARNING_RANK:-true}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+    volumes:
+      - images:/data/images
+      - artifacts:/app/ai-service/artifacts
+      - hf-cache:/root/.cache
+    ports:
+      - "5001:5001"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+
+volumes:
+  mongo-data:
+  redis-data:
+  images:
+  artifacts:
+  hf-cache:

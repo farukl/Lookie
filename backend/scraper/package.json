@@ -1,0 +1,33 @@
+{
+  "name": "lookie-scraper",
+  "version": "1.0.0",
+  "description": "Lookie fashion data-collection pipeline. Scrapes e-commerce product data (H&M MVP) via ScrapingBee, downloads images, and persists structured products into MongoDB for the ML embedding phase.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "scrape": "ts-node src/index.ts",
+    "scrape:hm": "ts-node src/index.ts --site=hm",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "scraper",
+    "fashion",
+    "scrapingbee",
+    "mongodb",
+    "lookie"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.3",
+    "mongoose": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}

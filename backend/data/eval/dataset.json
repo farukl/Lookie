@@ -1,0 +1,182 @@
+[
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/hoodie/asos-208952972.jpg",
+    "trueProductId": "asos-208952972",
+    "trueCategory": "hoodie"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/knitwear/taylorstitch-7523414114381.jpg",
+    "trueProductId": "taylorstitch-7523414114381",
+    "trueCategory": "knitwear"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/knitwear/asos-209974850.jpg",
+    "trueProductId": "asos-209974850",
+    "trueCategory": "knitwear"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/shorts/motel-15535124906366.jpg",
+    "trueProductId": "motel-15535124906366",
+    "trueCategory": "shorts"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/tshirt/edikted-9362663342247.jpg",
+    "trueProductId": "edikted-9362663342247",
+    "trueCategory": "tshirt"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/knitwear/asos-209917307.jpg",
+    "trueProductId": "asos-209917307",
+    "trueCategory": "knitwear"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/skirt/asos-210669346.jpg",
+    "trueProductId": "asos-210669346",
+    "trueCategory": "skirt"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/shorts/princesspolly-7830530162772.jpg",
+    "trueProductId": "princesspolly-7830530162772",
+    "trueCategory": "shorts"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/tshirt/represent-7347947307217.jpg",
+    "trueProductId": "represent-7347947307217",
+    "trueCategory": "tshirt"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/polo/asos-209527352.jpg",
+    "trueProductId": "asos-209527352",
+    "trueCategory": "polo"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/jacket/asos-208098932.jpg",
+    "trueProductId": "asos-208098932",
+    "trueCategory": "jacket"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/hoodie/hm-1301028001.jpg",
+    "trueProductId": "hm-1301028001",
+    "trueCategory": "hoodie"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/jacket/asos-210247934.jpg",
+    "trueProductId": "asos-210247934",
+    "trueCategory": "jacket"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/skirt/meshki-7661182517344.jpg",
+    "trueProductId": "meshki-7661182517344",
+    "trueCategory": "skirt"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/jeans/edikted-9355103731879.jpg",
+    "trueProductId": "edikted-9355103731879",
+    "trueCategory": "jeans"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/jeans/motel-15686230868350.jpg",
+    "trueProductId": "motel-15686230868350",
+    "trueCategory": "jeans"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/shoes/asos-209985370.jpg",
+    "trueProductId": "asos-209985370",
+    "trueCategory": "shoes"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/shirt/asos-210483762.jpg",
+    "trueProductId": "asos-210483762",
+    "trueCategory": "shirt"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/shirt/outerknown-10382699692216.jpg",
+    "trueProductId": "outerknown-10382699692216",
+    "trueCategory": "shirt"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/pants/edikted-10234319995047.jpg",
+    "trueProductId": "edikted-10234319995047",
+    "trueCategory": "pants"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/jacket/asos-210608967.jpg",
+    "trueProductId": "asos-210608967",
+    "trueCategory": "jacket"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/dress/meshki-7388482994272.jpg",
+    "trueProductId": "meshki-7388482994272",
+    "trueCategory": "dress"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/jeans/hm-1308273002.jpg",
+    "trueProductId": "hm-1308273002",
+    "trueCategory": "jeans"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/polo/kith-8286404313216.jpg",
+    "trueProductId": "kith-8286404313216",
+    "trueCategory": "polo"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/dress/princesspolly-7844202283092.jpg",
+    "trueProductId": "princesspolly-7844202283092",
+    "trueCategory": "dress"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/polo/represent-7688858370257.jpg",
+    "trueProductId": "represent-7688858370257",
+    "trueCategory": "polo"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/shoes/untuckit-6854980075598.jpg",
+    "trueProductId": "untuckit-6854980075598",
+    "trueCategory": "shoes"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/dress/meshki-7358536581216.jpg",
+    "trueProductId": "meshki-7358536581216",
+    "trueCategory": "dress"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/tshirt/hm-1314589005.jpg",
+    "trueProductId": "hm-1314589005",
+    "trueCategory": "tshirt"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/hoodie/hm-1257454004.jpg",
+    "trueProductId": "hm-1257454004",
+    "trueCategory": "hoodie"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/skirt/motel-15535145746814.jpg",
+    "trueProductId": "motel-15535145746814",
+    "trueCategory": "skirt"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/pants/asos-209746565.jpg",
+    "trueProductId": "asos-209746565",
+    "trueCategory": "pants"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/pants/represent-7631633580241.jpg",
+    "trueProductId": "represent-7631633580241",
+    "trueCategory": "pants"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/shoes/kith-8286365057152.jpg",
+    "trueProductId": "kith-8286365057152",
+    "trueCategory": "shoes"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/shorts/taylorstitch-6810120912973.jpg",
+    "trueProductId": "taylorstitch-6810120912973",
+    "trueCategory": "shorts"
+  },
+  {
+    "imagePath": "/Users/faruklacin/Desktop/Lookie/data/images/shirt/asos-210347167.jpg",
+    "trueProductId": "asos-210347167",
+    "trueCategory": "shirt"
+  }
+]

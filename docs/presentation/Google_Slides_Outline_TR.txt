@@ -1,0 +1,166 @@
+# Lookie — Google Slides / PowerPoint Outline (Türkçe)
+# Kullanım:
+#   Google Slides: Dosya → İçe aktar → Google Dokümanlar'dan slaytlar
+#     (Bu dosyayı Google Docs'a yapıştırın; Başlık 1 = slayt başlığı, madde işaretleri = içerik)
+#   PowerPoint: Her "--- SLAYT ---" bloğunu ayrı slayta kopyalayın
+#   veya Lookie_Savunma_Sunumu_TR.pptx dosyasını doğrudan açın.
+
+--- SLAYT 1 ---
+Lookie: Yapay Zeka Destekli Görsel Moda Arama Motoru
+
+• Bitirme Projesi — Bilgisayar Mühendisliği
+• Faruk Laçin
+• Kıyafet fotoğrafı yükle → çoklu perakendeciden görsel olarak benzer ürünleri bul
+• Veri toplama · ML gömme · sıralama motoru · web arayüzü
+• 7 entegre iş paketi (İP 1–7) ile modüler mimari
+
+[GÖRSEL: Ana sayfa ekran görüntüsü — dropzone + Lookie logosu]
+
+--- SLAYT 2 ---
+Problem Tanımı: Neden Görsel Moda Araması?
+
+• Metin tabanlı arama, stil/kesim/desen/rengi tanımlayamayan kullanıcılarda yetersiz kalır
+• Moda katalogları birçok perakendeci arasında parçalıdır
+• Kullanıcılar anahtar kelime yerine fotoğrafla arama yapar
+• Kullanılabilir sistem: katalog + ölçeklenebilir görsel benzerlik + akıllı sıralama
+• Boşluk: scraping → CLIP → hibrit sıralama → geri bildirim öğrenmesi entegrasyonu
+
+[GÖRSEL: Metin araması vs fotoğraf araması karşılaştırması]
+
+--- SLAYT 3 ---
+Proje Hedefleri
+
+• Otomatik web scraping ile çok kaynaklı moda ürün kataloğu
+• CLIP gömmeleri + isteğe bağlı moda fine-tuning
+• FAISS ile binlerce ürün görselinde hızlı benzerlik araması
+• Çok aşamalı sıralama: FAISS → sezgisel/gelişmiş rerank → öğrenme katmanı
+• React arayüzü: sürükle-bırak, cinsiyet filtresi, sıralama
+• JWT auth, arama geçmişi, kayıtlı ürünler, tıklama geri bildirimi
+• Docker Compose ile tekrarlanabilir dağıtım
+• Recall@1/5/10 metrikleri ile değerlendirme
+
+[GÖRSEL: Gantt şeması — sekiller/ornek_gantt_sema.JPG]
+
+--- SLAYT 4 ---
+Kullanılan Teknolojiler ve Seçim Gerekçeleri
+
+• Frontend: React 19 + Vite — bileşen modeli, hızlı HMR
+• Backend: Node.js + Express 5 — async I/O, Python subprocess köprüsü
+• ML: Python, CLIP (open_clip), FAISS — SOTA gömmeler, hızlı ANN
+• Veritabanı: MongoDB + Mongoose — esnek şema
+• Scraper: TypeScript + Cheerio + Axios — tip güvenli site parser'ları
+• Kimlik: JWT + bcryptjs — durumsuz API kimlik doğrulama
+• Dağıtım: Docker Compose + nginx
+
+[GÖRSEL: Katmanlı mimari diyagramı — tarayıcı → nginx → Express → Python/FAISS]
+
+--- SLAYT 5 ---
+Sistem Mimarisi
+
+• Üç katman: Sunum · Uygulama · Veri/ML
+• İP1 Scraper (TS): fetch → parse → görsel indir → MongoDB
+• İP2 AI Service (Python): embed → FAISS indeks → CLI köprü (bridge.py)
+• İP3–8 Backend (Node): arama, rerank, auth, feedback, metrikler
+• Frontend (React): yükleme UI, sonuç grid'i, geri bildirim
+• Artefaktlar: embeddings.npy, faiss.index, image_ids.json
+• İsteğe bağlı Redis: kalıcı event store
+
+[GÖRSEL: Mimari akış diyagramı — frontend/backend/scraper/ai-service]
+
+--- SLAYT 6 ---
+Uygulama İş Akışı
+
+• Offline: Scraper → MongoDB + yerel görseller
+• Offline: embed_dataset.py → vector_index.py build
+• Kullanıcı JPG/PNG (max 10 MB) yükler
+• Frontend sıkıştırır → POST /api/search/image
+• Python bridge → FAISS top-K → MongoDB zenginleştirme
+• Gelişmiş rerank + cinsiyet filtresi + öğrenme katmanı
+• Sonuçlar + gecikme metrikleri UI'a döner
+• 👍/👎 geri bildirimi gelecek sıralamayı iyileştirir
+
+[GÖRSEL: Sıra diyagramı veya dropzone + sonuç grid ekran görüntüsü]
+
+--- SLAYT 7 ---
+Temel Özellikler
+
+• CLIP ViT-B/32 + FAISS cosine similarity
+• İsteğe bağlı moda fine-tuning (finetune_clip.py)
+• 15+ site profili (H&M, ASOS, Trendyol, Shopify)
+• Erkek / kadın / tümü cinsiyet filtresi
+• Hibrit rerank: kategori, çeşitlilik, fiyat skoru
+• CTR tabanlı geri bildirim öğrenmesi
+• Kullanıcı hesapları, istek listesi, admin dashboard
+• İstemci optimizasyonları: sıkıştırma, debounce, önbellek
+• evaluate_accuracy.js — Recall@1/5/10
+
+[GÖRSEL: Ürün kartları — benzerlik %, geri bildirim butonları]
+
+--- SLAYT 8 ---
+Veritabanı Tasarımı (MongoDB — lookieDB)
+
+• scrapedproducts: productId, title, price, category, gender, sourceUrl, embedding ref
+• users: email, passwordHash, preferredCategories, searchHistory[], savedProducts[]
+• searchfeedback: sessionId, type, clickedProductId, position, rankingMode
+• Scraper yazar; backend okur; AI servis embedding referansı ekler
+• İndeksler: productId, email, sessionId
+• toPublicJSON() — parola hash'i asla sızmaz
+
+[GÖRSEL: ER diyagramı — üç koleksiyon ilişkisi]
+
+--- SLAYT 9 ---
+REST API Yapısı
+
+• POST /api/search/image — görsel arama (multipart, opsiyonel JWT)
+• POST /api/auth/register · login · GET /api/auth/me
+• GET/POST /api/user/* — profil, kayıtlı ürünler
+• POST /api/feedback/click · impression
+• GET /api/metrics/global · GET /api/dashboard/overview (admin)
+• GET /api/static/images/* — yerel ürün görselleri
+• Yanıt: { success, message, data }
+• Rate limit: global 300, auth 20, search 60 / 15 dk
+
+[GÖRSEL: Postman/Insomnia JSON yanıt örneği — latency + results]
+
+--- SLAYT 10 ---
+Güvenlik Önlemleri
+
+• JWT (HS256) + bcrypt parola hash
+• Rol tabanlı erişim (user / admin)
+• express-rate-limit — katmanlı limitler
+• Production CORS whitelist
+• Upload: MIME+uzantı doğrulama, 10 MB, temp silme
+• Girdi doğrulama: e-posta, min 8 karakter parola
+• Login hatası genel mesaj — e-posta numaralandırma yok
+• JWT_SECRET production'da zorunlu
+
+[GÖRSEL: Güvenlik katmanları diyagramı]
+
+--- SLAYT 11 ---
+Geliştirme Sırasında Karşılaşılan Zorluklar
+
+• Çoklu site scraping → SiteProfile kayıt defteri deseni
+• Node ↔ Python → subprocess bridge, JSON stdout, HTTP 502
+• CLIP moda boşluğu → isteğe bağlı fine-tuning
+• Ham FAISS yetersizliği → hibrit rerank + cinsiyet filtresi
+• Cold-start → kategori baz CTR
+• Cinsiyet filtresi → faissCandidateCount over-fetch
+• Performans vs doğruluk → env bayrakları (ENABLE_ADVANCED_RERANK)
+• Artımlı embedding → kararlı FAISS pozisyonları
+
+[GÖRSEL: Ham FAISS vs gelişmiş rerank karşılaştırması]
+
+--- SLAYT 12 ---
+Gelecek İyileştirmeler ve Sonuç
+
+• FAISS IVF/PQ — milyon ölçekli katalog
+• Kalıcı Python inference worker
+• Mobil uygulama (React Native)
+• Çok modlu arama: görsel + metin
+• OAuth2, refresh token
+• Otomatik scraper izleme
+• SONUÇ: Uçtan uca görsel moda arama pipeline'ı
+• Modüler mimari · hibrit sıralama · Docker dağıtımı
+• Teşekkürler — sorularınız?
+
+[GÖRSEL: Tam sonuç sayfası ekran görüntüsü + yol haritası]

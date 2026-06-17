@@ -1,0 +1,11 @@
+# Loki AI Service (Phase 2: CLIP + FAISS visual search)
+# Pinned to broadly-compatible, CPU-friendly versions.
+
+torch>=2.2,<3.0
+open_clip_torch>=2.24,<3.0
+faiss-cpu>=1.8,<2.0
+numpy>=1.26,<3.0
+Pillow>=10.0
+pymongo>=4.6,<5.0
+python-dotenv>=1.0
+tqdm>=4.66

@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/Users/faruklacin/Desktop/Lookie/backend/ai-service/artifacts/checkpoints/clip-finetuned.pt",
+  "model_name": "ViT-B-16",
+  "pretrained": "laion2b_s34b_b88k",
+  "epoch": 2,
+  "train_loss": 0.0961142009654582,
+  "val_loss": 0.08632512937936768,
+  "num_categories": 12,
+  "saved_at": "2026-05-31T20:22:39Z"
+}

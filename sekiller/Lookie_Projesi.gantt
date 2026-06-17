@@ -1,0 +1,161 @@
+{
+  "data": [
+    {
+      "TaskID": 1,
+      "TaskName": "İP 1: Veri Toplama ve Scraper Geliştirme",
+      "StartDate": "2025-11-10",
+      "EndDate": "2025-12-20",
+      "Duration": 41,
+      "Progress": 0,
+      "color": "#4A90D9",
+      "Predecessor": null,
+      "resources": [
+        {
+          "resourceId": "Faruk Laçin",
+          "resourceName": "Faruk Laçin",
+          "unit": 100
+        }
+      ],
+      "info": "<p>H&amp;M, ASOS, Trendyol ve Shopify markalarından veri toplama, scraper geliştirme, MongoDB kayıt.</p>",
+      "DurationUnit": "day",
+      "subtasks": []
+    },
+    {
+      "TaskID": 2,
+      "TaskName": "İP 2: CLIP Fine-Tuning ve Model İyileştirme",
+      "StartDate": "2025-12-21",
+      "EndDate": "2026-01-31",
+      "Duration": 42,
+      "Progress": 0,
+      "color": "#5B6ABF",
+      "Predecessor": "1",
+      "resources": [
+        {
+          "resourceId": "Faruk Laçin",
+          "resourceName": "Faruk Laçin",
+          "unit": 100
+        }
+      ],
+      "info": "<p>CLIP modelinin moda veri seti üzerinde fine-tuning, kategori ve ürün başlığı prompt'ları, doğruluk testleri.</p>",
+      "DurationUnit": "day",
+      "subtasks": []
+    },
+    {
+      "TaskID": 3,
+      "TaskName": "İP 3: Embedding ve FAISS İndeks Oluşturma",
+      "StartDate": "2026-02-01",
+      "EndDate": "2026-02-28",
+      "Duration": 28,
+      "Progress": 0,
+      "color": "#50B86C",
+      "Predecessor": "2",
+      "resources": [
+        {
+          "resourceId": "Faruk Laçin",
+          "resourceName": "Faruk Laçin",
+          "unit": 100
+        }
+      ],
+      "info": "<p>Fine-tune edilmiş CLIP ile toplu embedding üretimi, FAISS indeksi, Node-Python köprüsü (bridge.py).</p>",
+      "DurationUnit": "day",
+      "subtasks": []
+    },
+    {
+      "TaskID": 4,
+      "TaskName": "İP 4: Backend API ve Pipeline Entegrasyonu",
+      "StartDate": "2026-03-01",
+      "EndDate": "2026-04-15",
+      "Duration": 46,
+      "Progress": 0,
+      "color": "#2ECC71",
+      "Predecessor": "3",
+      "resources": [
+        {
+          "resourceId": "Faruk Laçin",
+          "resourceName": "Faruk Laçin",
+          "unit": 100
+        }
+      ],
+      "info": "<p>Görsel arama API (POST /api/search/image), scraper-AI-MongoDB entegrasyonu, cinsiyet filtresi ve JWT kimlik doğrulama.</p>",
+      "DurationUnit": "day",
+      "subtasks": []
+    },
+    {
+      "TaskID": 5,
+      "TaskName": "İP 5: Hibrit Sıralama ve Performans Optimizasyonu",
+      "StartDate": "2026-04-16",
+      "EndDate": "2026-05-10",
+      "Duration": 25,
+      "Progress": 0,
+      "color": "#F5A623",
+      "Predecessor": "4",
+      "resources": [
+        {
+          "resourceId": "Faruk Laçin",
+          "resourceName": "Faruk Laçin",
+          "unit": 100
+        }
+      ],
+      "info": "<p>Hibrit sıralama ağırlıkları optimizasyonu, geri bildirim tabanlı öğrenme, Recall@1/5/10 testleri.</p>",
+      "DurationUnit": "day",
+      "subtasks": []
+    },
+    {
+      "TaskID": 6,
+      "TaskName": "İP 6: Frontend Geliştirme ve UX İyileştirme",
+      "StartDate": "2026-05-11",
+      "EndDate": "2026-05-31",
+      "Duration": 21,
+      "Progress": 0,
+      "color": "#E67E22",
+      "Predecessor": "5",
+      "resources": [
+        {
+          "resourceId": "Faruk Laçin",
+          "resourceName": "Faruk Laçin",
+          "unit": 100
+        }
+      ],
+      "info": "<p>React arayüzü, görsel yükleme, sonuç listeleme, filtreleme, mobil uyumlu tasarım ve UX testleri.</p>",
+      "DurationUnit": "day",
+      "subtasks": []
+    },
+    {
+      "TaskID": 7,
+      "TaskName": "İP 7: Sistem Testi ve Yayınlama",
+      "StartDate": "2026-06-01",
+      "EndDate": "2026-06-15",
+      "Duration": 15,
+      "Progress": 0,
+      "color": "#E74C3C",
+      "Predecessor": "6",
+      "resources": [
+        {
+          "resourceId": "Faruk Laçin",
+          "resourceName": "Faruk Laçin",
+          "unit": 100
+        }
+      ],
+      "info": "<p>Uçtan uca test, Docker deploy, doğruluk ve performans raporu, bitirme tezi final raporu.</p>",
+      "DurationUnit": "day",
+      "subtasks": []
+    }
+  ],
+  "resources": [
+    {
+      "resourceId": "Faruk Laçin",
+      "resourceName": "Faruk Laçin"
+    }
+  ],
+  "advanced": {
+    "workWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ]
+  }
+}

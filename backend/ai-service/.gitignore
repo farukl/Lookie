@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Generated artifacts (embeddings + FAISS index) can be large.
+artifacts/*.npy
+artifacts/*.bin
+artifacts/*.index
+artifacts/*.json
+artifacts/checkpoints/*.pt
